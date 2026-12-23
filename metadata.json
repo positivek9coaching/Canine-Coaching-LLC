@@ -1,0 +1,6 @@
+{
+  "name": "Positive K9 Coaching",
+  "description": "Reward-based dog training and in-home behavior consulting focused on calm communication, practical everyday skills, and lasting trust.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
